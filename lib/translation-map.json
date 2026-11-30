@@ -234,5 +234,25 @@
   "pruebas-api-rest-nodejs-sqlite": {
     "slug": "test-rest-api-nodejs-sqlite",
     "title": "How to Test a REST API with Node.js and SQLite Without External Libraries"
+  },
+  "autenticacion-api-rest-nodejs-sqlite": {
+    "slug": "secure-rest-api-authentication-nodejs-sqlite",
+    "title": "Secure REST API Authentication with Node.js and SQLite: A Complete Tutorial"
+  },
+  "paginacion-cursor-sqlite-nodejs": {
+    "slug": "cursor-pagination-sqlite-nodejs",
+    "title": "Cursor Pagination with Node.js and SQLite: From LIMIT and OFFSET to Indexes"
+  },
+  "transacciones-sqlite-nodejs-inventario": {
+    "slug": "sqlite-transactions-nodejs-inventory",
+    "title": "SQL Transactions with Node.js and SQLite: Prevent Negative Inventory"
+  },
+  "idempotencia-api-rest-nodejs-sqlite": {
+    "slug": "idempotent-rest-api-nodejs-sqlite",
+    "title": "REST API Idempotency: Prevent Duplicate Orders with Node.js and SQLite"
+  },
+  "analizar-logs-json-python": {
+    "slug": "analyze-json-logs-python",
+    "title": "How to Analyze JSON Logs with Python: Build a Diagnostic Tool from Scratch"
   }
 }
