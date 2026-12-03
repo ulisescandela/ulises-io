@@ -262,5 +262,9 @@
   "reintentos-http-python-backoff-jitter": {
     "slug": "http-retries-python-exponential-backoff-jitter",
     "title": "HTTP Retries in Python: Exponential Backoff, Jitter and Retry-After"
+  },
+  "circuit-breaker-python-tutorial": {
+    "slug": "circuit-breaker-pattern-python-tutorial",
+    "title": "Circuit Breaker Pattern in Python from Scratch: Prevent Cascading Failures"
   }
 }
