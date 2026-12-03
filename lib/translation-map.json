@@ -254,5 +254,13 @@
   "analizar-logs-json-python": {
     "slug": "analyze-json-logs-python",
     "title": "How to Analyze JSON Logs with Python: Build a Diagnostic Tool from Scratch"
+  },
+  "joins-sql-inner-left-group-by-sqlite": {
+    "slug": "sql-joins-inner-left-group-by-sqlite",
+    "title": "SQL JOINs from Scratch: INNER JOIN, LEFT JOIN and GROUP BY with SQLite"
+  },
+  "reintentos-http-python-backoff-jitter": {
+    "slug": "http-retries-python-exponential-backoff-jitter",
+    "title": "HTTP Retries in Python: Exponential Backoff, Jitter and Retry-After"
   }
 }
