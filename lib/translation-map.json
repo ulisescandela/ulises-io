@@ -266,5 +266,9 @@
   "circuit-breaker-python-tutorial": {
     "slug": "circuit-breaker-pattern-python-tutorial",
     "title": "Circuit Breaker Pattern in Python from Scratch: Prevent Cascading Failures"
+  },
+  "limitar-concurrencia-python-asyncio-semaphore": {
+    "slug": "limit-concurrency-python-asyncio-semaphore",
+    "title": "How to Limit Concurrency in Python with asyncio.Semaphore"
   }
 }
