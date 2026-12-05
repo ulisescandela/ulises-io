@@ -270,5 +270,9 @@
   "limitar-concurrencia-python-asyncio-semaphore": {
     "slug": "limit-concurrency-python-asyncio-semaphore",
     "title": "How to Limit Concurrency in Python with asyncio.Semaphore"
+  },
+  "colas-asincronas-python-asyncio-queue-backpressure": {
+    "slug": "python-asyncio-queue-backpressure",
+    "title": "Async Queues in Python with asyncio.Queue and Backpressure"
   }
 }
