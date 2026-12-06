@@ -274,5 +274,9 @@
   "colas-asincronas-python-asyncio-queue-backpressure": {
     "slug": "python-asyncio-queue-backpressure",
     "title": "Async Queues in Python with asyncio.Queue and Backpressure"
+  },
+  "plazo-compartido-tareas-asyncio-python": {
+    "slug": "python-asyncio-shared-deadline",
+    "title": "How to Share a Deadline Across asyncio Tasks in Python"
   }
 }
