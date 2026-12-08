@@ -282,5 +282,9 @@
   "cache-ttl-python-monotonic": {
     "slug": "python-ttl-cache-monotonic",
     "title": "Build a Bounded TTL Cache in Python with a Monotonic Clock"
+  },
+  "evitar-estampida-cache-python-asyncio": {
+    "slug": "python-asyncio-singleflight-cache-stampede",
+    "title": "How to Prevent a Cache Stampede in Python with asyncio and Single-Flight"
   }
 }
