@@ -286,5 +286,9 @@
   "evitar-estampida-cache-python-asyncio": {
     "slug": "python-asyncio-singleflight-cache-stampede",
     "title": "How to Prevent a Cache Stampede in Python with asyncio and Single-Flight"
+  },
+  "cache-stale-while-revalidate-python": {
+    "slug": "python-stale-while-revalidate-cache",
+    "title": "Stale-While-Revalidate in Python: Serve Cached Data While It Refreshes"
   }
 }
