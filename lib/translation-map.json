@@ -290,5 +290,9 @@
   "cache-stale-while-revalidate-python": {
     "slug": "python-stale-while-revalidate-cache",
     "title": "Stale-While-Revalidate in Python: Serve Cached Data While It Refreshes"
+  },
+  "cache-negative-python": {
+    "slug": "negative-caching-python",
+    "title": "Negative Caching in Python: Cache Missing Records Without Hiding Failures"
   }
 }
