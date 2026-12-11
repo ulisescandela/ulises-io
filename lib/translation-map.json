@@ -294,5 +294,9 @@
   "cache-negative-python": {
     "slug": "negative-caching-python",
     "title": "Negative Caching in Python: Cache Missing Records Without Hiding Failures"
+  },
+  "cache-jitter-ttl-python": {
+    "slug": "python-cache-ttl-jitter",
+    "title": "Spread Cache Expiration with TTL Jitter in Python"
   }
 }
