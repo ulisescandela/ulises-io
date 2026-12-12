@@ -298,5 +298,9 @@
   "cache-jitter-ttl-python": {
     "slug": "python-cache-ttl-jitter",
     "title": "Spread Cache Expiration with TTL Jitter in Python"
+  },
+  "metricas-cache-python": {
+    "slug": "python-cache-metrics",
+    "title": "Measure Cache Effectiveness in Python: Hits, Misses and Evictions"
   }
 }
