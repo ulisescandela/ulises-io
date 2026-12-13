@@ -302,5 +302,9 @@
   "metricas-cache-python": {
     "slug": "python-cache-metrics",
     "title": "Measure Cache Effectiveness in Python: Hits, Misses and Evictions"
+  },
+  "limpieza-cache-ttl-python-heap": {
+    "slug": "python-ttl-cache-heap-cleanup",
+    "title": "Clean Up Expired TTL Cache Entries in Python with a Heap"
   }
 }
