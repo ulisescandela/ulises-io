@@ -310,5 +310,9 @@
   "invalidacion-cache-python-generaciones": {
     "slug": "python-cache-invalidation-generations",
     "title": "Prevent Stale Cache Refills in Python with Generation Tokens"
+  },
+  "claves-cache-python-filtros": {
+    "slug": "python-cache-keys-filters",
+    "title": "Cache Keys in Python: Normalize Filters Without Mixing Results"
   }
 }
