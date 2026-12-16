@@ -314,5 +314,9 @@
   "claves-cache-python-filtros": {
     "slug": "python-cache-keys-filters",
     "title": "Cache Keys in Python: Normalize Filters Without Mixing Results"
+  },
+  "claves-cache-distribuida-python": {
+    "slug": "python-distributed-cache-keys",
+    "title": "Distributed Cache Keys in Python: Stable Encoding and Namespaces"
   }
 }
