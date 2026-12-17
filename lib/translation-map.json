@@ -318,5 +318,9 @@
   "claves-cache-distribuida-python": {
     "slug": "python-distributed-cache-keys",
     "title": "Distributed Cache Keys in Python: Stable Encoding and Namespaces"
+  },
+  "claves-cache-python-hmac": {
+    "slug": "python-hmac-cache-keys",
+    "title": "HMAC Cache Keys in Python: Protect Predictable Identifiers and Rotate Secrets"
   }
 }
