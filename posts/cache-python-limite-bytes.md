@@ -55,7 +55,7 @@ class ByteCache:
         return True
 ```
 
-El contador used mantiene la suma de los tamaños admitidos. Cada inserción válida conserva el invariante used <= budget. No contamos caracteres Unicode sino bytes codificados. Los valores son inmutables, de modo que el llamador no puede ampliar un valor después de insertarlo. La entrada de coste cero se rechaza para evitar una política ambigua. El diccionario es interno por contrato: no lo modifiques desde fuera.
+El contador used mantiene la suma de los tamaños admitidos. Cada inserción válida conserva el invariante `used <= budget`. No contamos caracteres Unicode sino bytes codificados. Los valores son inmutables, de modo que el llamador no puede ampliar un valor después de insertarlo. La entrada de coste cero se rechaza para evitar una política ambigua. El diccionario es interno por contrato: no lo modifiques desde fuera.
 
 ## Ejemplo
 

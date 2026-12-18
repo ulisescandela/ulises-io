@@ -56,7 +56,7 @@ class ByteCache:
         return True
 ```
 
-The used counter tracks admitted sizes. Each successful insertion preserves the invariant used <= budget. Count encoded bytes rather than Unicode characters. Values are immutable, so callers cannot grow them after insertion. Zero-cost entries are rejected to avoid an ambiguous policy. The dictionary is internal by contract: do not mutate it externally.
+The used counter tracks admitted sizes. Each successful insertion preserves the invariant `used <= budget`. Count encoded bytes rather than Unicode characters. Values are immutable, so callers cannot grow them after insertion. Zero-cost entries are rejected to avoid an ambiguous policy. The dictionary is internal by contract: do not mutate it externally.
 
 ## Example
 
