@@ -322,5 +322,9 @@
   "claves-cache-python-hmac": {
     "slug": "python-hmac-cache-keys",
     "title": "HMAC Cache Keys in Python: Protect Predictable Identifiers and Rotate Secrets"
+  },
+  "cache-python-limite-bytes": {
+    "slug": "python-cache-byte-budget",
+    "title": "Bound Cache Memory with a Byte Budget in Python"
   }
 }
