@@ -326,5 +326,9 @@
   "cache-python-limite-bytes": {
     "slug": "python-cache-byte-budget",
     "title": "Bound Cache Memory with a Byte Budget in Python"
+  },
+  "cache-python-admision-dos-accesos": {
+    "slug": "python-two-hit-cache-admission",
+    "title": "Keep One-Off Requests from Flushing Your Python LRU Cache"
   }
 }
