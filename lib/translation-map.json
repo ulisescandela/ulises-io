@@ -330,5 +330,9 @@
   "cache-python-admision-dos-accesos": {
     "slug": "python-two-hit-cache-admission",
     "title": "Keep One-Off Requests from Flushing Your Python LRU Cache"
+  },
+  "cache-python-admision-ventana-tiempo": {
+    "slug": "python-cache-admission-time-window",
+    "title": "Time-Bounded Two-Hit Cache Admission in Python"
   }
 }
