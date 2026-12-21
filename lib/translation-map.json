@@ -334,5 +334,9 @@
   "cache-python-admision-ventana-tiempo": {
     "slug": "python-cache-admission-time-window",
     "title": "Time-Bounded Two-Hit Cache Admission in Python"
+  },
+  "cache-python-admision-coste": {
+    "slug": "python-cost-aware-cache-admission",
+    "title": "Cost-Aware Cache Admission in Python"
   }
 }
