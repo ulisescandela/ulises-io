@@ -338,5 +338,9 @@
   "cache-python-admision-coste": {
     "slug": "python-cost-aware-cache-admission",
     "title": "Cost-Aware Cache Admission in Python"
+  },
+  "cache-python-cuotas-tenant": {
+    "slug": "python-cache-tenant-quotas",
+    "title": "Per-Tenant Cache Quotas in Python"
   }
 }
