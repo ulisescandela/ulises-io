@@ -55,7 +55,7 @@ Abre una terminal en la carpeta y ejecuta:
 python -c "from reuse import curve; print(curve('ABACBA', [0,1,2,3]))"
 ```
 
-El resultado esperado es {0: (0, 6), 1: (0, 6), 2: (1, 6), 3: (3, 6)}. La capacidad dos consigue un acierto de seis; la capacidad tres consigue tres. Las tres primeras apariciones de claves distintas son fallos obligatorios, independientemente de la capacidad. En esta muestra aumentar de tres a cuatro no aporta beneficio.
+El resultado esperado es `{0: (0, 6), 1: (0, 6), 2: (1, 6), 3: (3, 6)}`. La capacidad dos consigue un acierto de seis; la capacidad tres consigue tres. Las tres primeras apariciones de claves distintas son fallos obligatorios, independientemente de la capacidad. En esta muestra aumentar de tres a cuatro no aporta beneficio.
 
 ## Pruebas reproducibles
 

@@ -56,7 +56,7 @@ Open a terminal in the directory and run:
 python -c "from reuse import curve; print(curve('ABACBA', [0,1,2,3]))"
 ```
 
-The expected result is {0: (0, 6), 1: (0, 6), 2: (1, 6), 3: (3, 6)}. Capacity two yields one hit out of six; capacity three yields three. The three first occurrences of distinct keys are compulsory misses regardless of capacity. Increasing capacity from three to four adds no benefit for this sample.
+The expected result is `{0: (0, 6), 1: (0, 6), 2: (1, 6), 3: (3, 6)}`. Capacity two yields one hit out of six; capacity three yields three. The three first occurrences of distinct keys are compulsory misses regardless of capacity. Increasing capacity from three to four adds no benefit for this sample.
 
 ## Reproducible tests
 
