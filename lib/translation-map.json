@@ -346,5 +346,9 @@
   "comparar-cache-python-trazas": {
     "slug": "python-cache-trace-replay",
     "title": "Replay Request Traces to Compare Python Cache Policies"
+  },
+  "cache-python-distancia-reutilizacion": {
+    "slug": "python-cache-reuse-distance",
+    "title": "Estimate LRU Cache Hit Rates with Reuse Distance in Python"
   }
 }
