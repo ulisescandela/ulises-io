@@ -350,5 +350,9 @@
   "cache-python-distancia-reutilizacion": {
     "slug": "python-cache-reuse-distance",
     "title": "Estimate LRU Cache Hit Rates with Reuse Distance in Python"
+  },
+  "precalentar-cache-lru-python": {
+    "slug": "python-lru-cache-warmup",
+    "title": "Warm an LRU Cache in Python Without Overloading the Origin"
   }
 }
