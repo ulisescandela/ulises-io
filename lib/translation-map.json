@@ -354,5 +354,9 @@
   "precalentar-cache-lru-python": {
     "slug": "python-lru-cache-warmup",
     "title": "Warm an LRU Cache in Python Without Overloading the Origin"
+  },
+  "cache-http-etag-python": {
+    "slug": "python-http-cache-etag",
+    "title": "Revalidate an HTTP Cache with ETags in Python"
   }
 }
