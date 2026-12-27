@@ -358,5 +358,9 @@
   "cache-http-etag-python": {
     "slug": "python-http-cache-etag",
     "title": "Revalidate an HTTP Cache with ETags in Python"
+  },
+  "cache-http-frescura-python": {
+    "slug": "python-http-cache-freshness",
+    "title": "Calculate HTTP Cache Freshness in Python with Age and max-age"
   }
 }
