@@ -362,5 +362,9 @@
   "cache-http-frescura-python": {
     "slug": "python-http-cache-freshness",
     "title": "Calculate HTTP Cache Freshness in Python with Age and max-age"
+  },
+  "cache-http-vary-python": {
+    "slug": "python-http-cache-vary",
+    "title": "Separate HTTP Cache Variants with Vary in Python"
   }
 }
