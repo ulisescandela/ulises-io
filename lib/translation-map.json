@@ -366,5 +366,9 @@
   "cache-http-vary-python": {
     "slug": "python-http-cache-vary",
     "title": "Separate HTTP Cache Variants with Vary in Python"
+  },
+  "cache-http-politica-almacenamiento-python": {
+    "slug": "python-http-cache-storage-policy",
+    "title": "Decide Which HTTP Responses to Cache with Python"
   }
 }
