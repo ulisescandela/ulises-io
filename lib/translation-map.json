@@ -370,5 +370,9 @@
   "cache-http-politica-almacenamiento-python": {
     "slug": "python-http-cache-storage-policy",
     "title": "Decide Which HTTP Responses to Cache with Python"
+  },
+  "invalidacion-cache-http-metodos-inseguros-python": {
+    "slug": "python-http-cache-unsafe-method-invalidation",
+    "title": "Invalidate HTTP Cache Entries After Writes in Python"
   }
 }
