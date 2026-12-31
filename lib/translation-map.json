@@ -374,5 +374,9 @@
   "invalidacion-cache-http-metodos-inseguros-python": {
     "slug": "python-http-cache-unsafe-method-invalidation",
     "title": "Invalidate HTTP Cache Entries After Writes in Python"
+  },
+  "cache-http-only-if-cached-python": {
+    "slug": "python-http-cache-only-if-cached",
+    "title": "Honor only-if-cached in an HTTP Cache with Python"
   }
 }
