@@ -378,5 +378,9 @@
   "cache-http-only-if-cached-python": {
     "slug": "python-http-cache-only-if-cached",
     "title": "Honor only-if-cached in an HTTP Cache with Python"
+  },
+  "validadores-http-fecha-etag-python": {
+    "slug": "python-http-conditional-validator-precedence",
+    "title": "Evaluate If-Modified-Since and ETags on an HTTP Server in Python"
   }
 }
